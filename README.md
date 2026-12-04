@@ -55,10 +55,3 @@ com.mailow
   smtp/        SmtpSender (Jakarta Mail + failure classification)
   worker/      EmailWorkerManager (worker threads)
 ```
-
-## Naming convention
-
-camelCase everywhere we control it: Java fields/methods/records, JSON fields, SQL columns and tables
-(`nextAttemptAt`, `emailAttempts`), and `mailow.*` property keys. Class names stay PascalCase and
-packages lowercase (Java language convention). Constants and enum values stay UPPER_SNAKE.
-PostgreSQL folds unquoted identifiers to lowercase, so never quote them in SQL.
